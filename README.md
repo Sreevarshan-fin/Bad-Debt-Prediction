@@ -22,8 +22,7 @@
 
 ## 1. Problem Statement 
 
-In the current business process, products or services are sometimes sold to customers who later default on payments, leading to **bad debts and financial losses**. These defaults not only impact revenue but also affect **cash flow and risk management**. Presently, there is no predictive system in place to **assess the creditworthiness or payment behavior** of a customer before the sale is made.
-To address this issue, the project aims to develop a **predictive machine learning model** that can **identify potential bad debts in advance**, using historical customer and transaction data. By analyzing patterns in past purchases, payment behaviors, credit scores, and other related features, the model will enable the business to make data-driven decisions on whether to approve or reject a sale, thereby **minimizing financial risk** and improving overall profitability
+The business sometimes sells to customers who later default, causing bad debts, lost revenue and cash flow problems, because no system exists to check a customer's payment risk before the sale. This project will build a machine learning model that uses historical customer and transaction data, such as past purchases, payment behavior and credit scores, to predict likely defaults in advance. The resulting risk score will help the business decide whether to approve, limit or reject a sale, reducing financial risk and improving profitability.
 
 ---
 
