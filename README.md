@@ -20,9 +20,9 @@
 
 ------
 
-## 1. Problem Statement 
+### [Problem Statement](docs/problem_statement.md)
 
-The business sometimes sells to customers who later default, causing bad debts, lost revenue and cash flow problems, because no system exists to check a customer's payment risk before the sale. This project will build a machine learning model that uses historical customer and transaction data, such as past purchases, payment behavior and credit scores, to predict likely defaults in advance. The resulting risk score will help the business decide whether to approve, limit or reject a sale, reducing financial risk and improving profitability.
+The business sometimes sells to customers who later default, causing bad debts, lost revenue and cash flow problems, because there is no system to check a customer's payment risk before the sale. This project will build a machine learning model that uses historical customer and transaction data to predict likely defaults in advance, helping the business decide whether to approve, limit or reject a sale and improve profitability.
 
 ---
 
