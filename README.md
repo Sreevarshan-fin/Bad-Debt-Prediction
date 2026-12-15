@@ -26,17 +26,14 @@ The business sometimes sells to customers who later default, causing bad debts, 
 
 ---
 
-## 1. Data Profiling and Preparation -- 94% 
+## Dataset Description
 
-- **Dataset Description** - The data comprises 110,000 observations and 99 variables. Data has been merged from different sources (customer, loan, credit bureau details and payment histories) to create a Credit Risk Master Table.
-  
-- **Data Quality Assessment** – Examined the initial dataset for data types, missing values, duplicate records and incorrect entries. Identified and removed **3,644 duplicate records**.
+The raw dataset comprises **110,000 observations** and **99 variables**. Data was consolidated from four sources into a single **Credit Risk Master Table**:
 
-- **Missing Values:** Within the dataset, between **30-40%** of missing values were present. However, it was considered whether the missing values could provide useful information with regards to credit risk. Variables with missing values were therefore not immediately removed. However, **8 variables** had approximately **90%** missing values. These variables were removed as little additional useful information was provided by them. Upon analysis it was found that variable ‘ SCORE_INDICATOR_CR22’ did not fit logically with default risk. The higher the score, the higher the risk of default so this variable was removed.
-  
-- **Dataset Integration and Validation**- Data from the customer, loan, credit bureau and general information was merged according to customer identifier. During combination, **12,611**    customer identifiers were not found in all datasets. Therefore, these were removed. Further validation was performed on individual observations. This meant additional **1,896** observations were removed.
-
-After this process **91,849 observations and 89 variables** remained in a single Credit Risk Master Table.
+- Customer details
+- Loan details
+- Credit bureau details
+- Payment histories
 
 ## 2. Data Splitting and Leakage Prevention
 
