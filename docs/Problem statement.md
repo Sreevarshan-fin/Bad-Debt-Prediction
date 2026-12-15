@@ -1,7 +1,7 @@
 
 
-# Problem Statement: Predicting Bad Debts Before a Sale Is Made
----
+# Problem Statement
+
 
 ## 1. Background
 
