@@ -25,9 +25,8 @@
 The business sometimes sells to customers who later default, causing bad debts, lost revenue and cash flow problems, because there is no system to check a customer's payment risk before the sale. This project will build a machine learning model that uses historical customer and transaction data to predict likely defaults in advance, helping the business decide whether to approve, limit or reject a sale and improve profitability.
 
 ---
-
 <p align="center">
-  <img src="zassets/Ml architecture.drawio.png" alt="Bad Debt Prediction">
+  <img src="zassets/Ml architecture.drawio.png" alt="ML Architecture" width="60%">
 </p>
 
 ---
