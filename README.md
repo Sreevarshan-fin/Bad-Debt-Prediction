@@ -40,28 +40,6 @@ The raw dataset comprises **110,000 observations** and **99 variables**. Data wa
 - Credit bureau details
 - Payment histories
 
-## 2. Data Splitting and Leakage Prevention
-
-Split into a **test set (25%) and training set (75%)**. This ensured **no data leakage** occurred. The test set was not used at all during data exploration, features selection and preprocessing. The training set was used to perform data exploration, features analysis and model building. However, only the test set was used to evaluate the model's performance.
-This means we have an independent test set which allows us to get a more accurate indication of how well the model would work with new da
-
-## 3. Exploratory Data Analysis (EDA)
-
-I started by examining the distribution of the target variable, `OUTCOME`, which revealed a significant class imbalance. Approximately **92% of customers belonged to Good Debt and 8% to Bad Debt**. I also explored numerical and categorical features using descriptive statistics, histograms, boxplots and frequency distributions to understand the underlying patterns in the data.
-
-I compared the **CR21 and CR22 credit bureau features** across Good Debt and Bad Debt customers using box plots to understand how their distributions and median values differed between the two groups. The comparison showed more noticeable differences in several CR22 features, making them more relevant for further credit risk analysis. Based on these observations, I selected relevant CR22 features for subsequent analysis and model development.
-
-I also examined previous defaults, repayment patterns and delinquency indicators to understand how customer payment behaviour differed between Good Debt and Bad Debt customers.
-
-To understand the relationship between credit exposure and repayment behaviour, I examined scatter plots involving features such as `RISK_SCORE`, `SCORE_CR22`, delinquency counts and payment irregularity indicators against `CREDIT_CARD_AMT_CR22`, `OVERDRAFT_AMT_CR22`, `DEFAULT_AMT` and `DEFAULT_UNPAID_AMT_CR22`.
-
-The plots showed that these **relationships were not always linear**. Some customers had relatively low outstanding or default amounts but still displayed high-risk payment behavior. Similarly, higher credit exposure did not necessarily mean a proportionately higher risk of default. This suggested that default risk was influenced by a combination of credit history, repayment behavior and credit exposure rather than any single feature.
-
-I also examined **outliers using the Interquartile Range (IQR) method**. The highest outlier percentages were found in `CLOSED_ACCT_CR22` (24.11%), `CREDIT_CARD_AMT_CR22` (21.22%) and `Cumulative_Delinquency_Exposure` (17.93%). After reviewing these features, I retained the outliers because many represented genuine customer credit and payment behaviour rather than data errors.
-
-Based on these findings, I assessed the features according to their statistical patterns, observed behaviour and relevance to credit risk. For further analysis, they were organised into four categories: **Credit Risk, Payment Behaviour, Credit Exposure and Customer Profile**.
-
-
 
 ## 3. Model Development
 
