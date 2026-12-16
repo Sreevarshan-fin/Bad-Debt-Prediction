@@ -27,7 +27,7 @@ The business sometimes sells to customers who later default, causing bad debts, 
 ---
 
 <p align="center">
-  <img src="zassets/Ml architecture.drawio.png" alt="Bad Debt Prediction" width="900">
+  <img src="zassets/Ml architecture.drawio.png" alt="Bad Debt Prediction">
 </p>
 
 ---
