@@ -54,6 +54,9 @@ A machine learning project that predicts bad debt before a sale is made, using c
 3. **Model Development:** Applied SMOTE-Tomek to the training data only and compared Random Forest, XGBoost and CatBoost.
    Selected Random Forest (81.39% Bad Debt recall, ROC-AUC 0.7377) for its business-relevant drivers, tracked with MLflow.
 
+4. **Deployment:** The Random Forest model is served through a FastAPI backend and a Streamlit front end, packaged as a Docker image, pushed to AWS ECR and run on AWS ECS.
+    The best model and cleaned data are stored in AWS, and users get risk predictions one at a time or in batches through the app.
+
 
 
 #### MLflow Experiment Tracking and Model Registry
