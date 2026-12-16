@@ -26,7 +26,7 @@ The business sometimes sells to customers who later default, causing bad debts, 
 
 ---
 <p align="center">
-  <img src="zassets/Ml architecture.drawio.png" alt="ML Architecture" width="60%">
+  <img src="zassets/Ml architecture.drawio.png" alt="ML Architecture" width="70%">
 </p>
 
 ---
