@@ -26,6 +26,12 @@ The business sometimes sells to customers who later default, causing bad debts, 
 
 ---
 
+<p align="center">
+  <img src="zassets/Ml architecture.drawio.png" alt="Bad Debt Prediction" width="900">
+</p>
+
+---
+
 ## Dataset Description
 
 The raw dataset comprises **110,000 observations** and **99 variables**. Data was consolidated from four sources into a single **Credit Risk Master Table**:
