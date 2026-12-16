@@ -20,7 +20,7 @@
 
 ------
 
-### [Problem Statement](docs/Problem-Statement.md)
+### [Problem Statement](docs/1.Problem-Statement.md)
 
 The business sometimes sells to customers who later default, causing bad debts, lost revenue and cash flow problems, because there is no system to check a customer's payment risk before the sale. This project will build a machine learning model that uses historical customer and transaction data to predict likely defaults in advance, helping the business decide whether to approve, limit or reject a sale and improve profitability.
 
