@@ -41,6 +41,18 @@ The raw dataset comprises **110,000 observations** and **99 variables**. Data wa
 - Payment histories
 
 ----
+### Solution 
+
+A machine learning project that predicts bad debt before a sale is made, using customer, loan, credit bureau and payment history data.
+
+1. **Data Profiling:** Merged four sources (110,000 rows, 99 variables) into one Credit Risk Master Table.
+   Removed duplicates and unmatched IDs and cleaned types, text and codes, leaving 91,849 rows.
+   
+2. **Exploratory Data Analysis:** Found a 92/8 Good/Bad Debt imbalance and chose CR22 bureau features over CR21.
+   Retained genuine outliers and grouped features into Credit Risk, Payment Behaviour, Credit Exposure and Customer Profile.
+   
+3. **Model Development:** Applied SMOTE-Tomek to the training data only and compared Random Forest, XGBoost and CatBoost.
+   Selected Random Forest (81.39% Bad Debt recall, ROC-AUC 0.7377) for its business-relevant drivers, tracked with MLflow.
 
 
 
