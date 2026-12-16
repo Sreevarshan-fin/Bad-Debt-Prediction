@@ -61,9 +61,9 @@ A machine learning project that predicts bad debt before a sale is made, using c
 
 #### MLflow Experiment Tracking and Model Registry
 
-MLflow was used to record and compare experiments conducted with Random Forest, XGBoost and CatBoost. Model parameters, classification thresholds and test performance metrics were logged for each experiment. All three trained models were also registered in the MLflow Model Registry, with individual versions maintained for tracking and future reference.
+Every experiment for Random Forest, XGBoost and CatBoost was logged in MLflow, including its parameters, classification threshold and test metrics. All three models are also registered in the MLflow Model Registry, each with its own version, so any model can be traced back or reloaded later.
 
-**Registered Models*
+**Registered Models**
 
 <div align="center">
   <img src="zassets/registered_table.png" alt="MLflow Registered Models" width="100%">
@@ -72,4 +72,7 @@ MLflow was used to record and compare experiments conducted with Random Forest, 
 <p align="center">
   <em>Figure: MLflow Model Registry showing the three registered models and their versions.</em>
 </p>
+
+
+
 
